@@ -1,0 +1,282 @@
+Java Data Types and Ranges
+
+byte → 8 bits → -128 to 127
+
+short → 16 bits → -32,768 to 32,767
+
+int → 32 bits → -2,147,483,648 to 2,147,483,647
+
+long → 64 bits → -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807
+
+float → 32 bits → ±3.4e−38 to ±3.4e+38 (~7 digits precision)
+
+double → 64 bits → ±1.7e−308 to ±1.7e+308 (~15 digits precision)
+
+char → 16 bits (unsigned) → 0 to 65,535 (Unicode)
+
+boolean → JVM-dependent → true/false
+
+Wrapper Class Constants:
+
+Byte.MIN_VALUE=-128 , Byte.MAX_VALUE=127
+
+Short.MIN_VALUE=-32768 , Short.MAX_VALUE=32767
+
+Integer.MIN_VALUE=-2147483648 , Integer.MAX_VALUE=2147483647
+
+Long.MIN_VALUE=-9223372036854775808 , Long.MAX_VALUE=9223372036854775807
+
+Float.MIN_VALUE=1.4E-45 , Float.MAX_VALUE=3.4028235E38
+
+Double.MIN_VALUE=4.9E-324 , Double.MAX_VALUE=1.7976931348623157E308
+
+Character.MIN_VALUE='\u0000'(0) , Character.MAX_VALUE='\uffff'(65535)
+
+Java Exceptions
+
+Throwable – root
+
+Error – serious, not handled
+
+Exception – can be handled
+
+Checked – compile-time
+
+Unchecked – runtime
+
+try – monitor block
+
+catch – handle block
+
+finally – always executes
+
+throw – raise exception
+
+throws – declare exception
+
+NullPointerException – null access
+
+ArithmeticException – /0 error
+
+ArrayIndexOutOfBounds – invalid index
+
+ClassNotFoundException – class missing
+
+IOException – input/output fail
+
+NumberFormatException – invalid parse
+
+Java Collections
+
+Collection – root interface
+
+List – ordered, duplicates
+
+ArrayList – dynamic array
+
+LinkedList – doubly linked
+
+Vector – synchronized list
+
+Stack – LIFO
+
+Set – unique elements
+
+HashSet – no order
+
+LinkedHashSet – insertion order
+
+TreeSet – sorted
+
+Queue – FIFO
+
+PriorityQueue – priority order
+
+ArrayDeque – double-ended
+
+Map – key-value pairs
+
+HashMap – unordered
+
+LinkedHashMap – insertion order
+
+TreeMap – sorted keys
+
+Hashtable – synchronized map
+
+ConcurrentHashMap – thread-safe
+
+------------------------------------
+StringBuffer vs StringBuilder
+
+Mutability – both mutable (unlike String)
+
+Thread-Safety –
+
+StringBuffer – synchronized, thread-safe
+
+StringBuilder – not synchronized, faster
+
+Performance –
+
+StringBuffer – slower due to synchronization overhead
+
+StringBuilder – faster, better for single-thread
+
+Memory – both use heap, maintain internal char[] buffer (expandable)
+
+Usage –
+
+StringBuffer – use in multithreaded env
+
+StringBuilder – use in single-thread, high efficiency
+
+Introduced –
+
+StringBuffer – JDK 1.0
+
+StringBuilder – JDK 1.5
+
+------------------------------
+
+1. Techniques
+
+Brute Force – try all possibilities
+
+Divide & Conquer – split, solve, combine (MergeSort, QuickSort)
+
+Greedy – local best → global best (Kruskal, Prim, Huffman)
+
+Dynamic Programming – overlapping subproblems + optimal substructure (Fibonacci, Knapsack)
+
+Backtracking – trial & error with undo (N-Queens, Sudoku)
+
+Recursion – function calls itself
+
+Sliding Window – optimize subarray problems
+
+Two Pointers – left/right index traversal
+
+Binary Search – divide sorted space
+
+Hashing – map keys to values
+
+Bit Manipulation – use bits for optimization
+
+2. Sorting Algorithms
+
+Bubble Sort – swap adjacents
+
+Selection Sort – pick min/max
+
+Insertion Sort – place in correct position
+
+Merge Sort – divide & conquer
+
+Quick Sort – partition around pivot
+
+Heap Sort – use max-heap/min-heap
+
+Counting Sort – frequency-based
+
+Radix Sort – digit by digit
+
+Bucket Sort – distribute into buckets
+
+3. Searching Algorithms
+
+Linear Search – sequential scan
+
+Binary Search – sorted array
+
+Ternary Search – 3 parts (sorted)
+
+Jump Search – block-wise search
+
+Exponential Search – double steps + binary
+
+4. Graph Algorithms
+
+BFS – level-order traversal
+
+DFS – depth-first traversal
+
+Dijkstra – shortest path (non-negative)
+
+Bellman-Ford – shortest path (negative allowed)
+
+Floyd-Warshall – all-pairs shortest path
+
+Kruskal – MST (greedy, edges)
+
+Prim – MST (greedy, vertices)
+
+Topological Sort – ordering DAG
+
+Kosaraju/Tarjan – strongly connected components
+
+Union-Find (DSU) – disjoint sets
+
+5. Tree Algorithms
+
+Traversals – Inorder, Preorder, Postorder, Level Order
+
+BST Operations – insert, delete, search
+
+Heap Operations – insert, delete, heapify
+
+Trie – prefix tree for strings
+
+Segment Tree – range queries/updates
+
+Fenwick Tree (BIT) – range sum queries
+
+6. String Algorithms
+
+Pattern Matching – Naive, KMP, Rabin-Karp
+
+Z-Algorithm – substring search
+
+Manacher – longest palindromic substring
+
+Suffix Array/Tree – advanced string ops
+
+7. Other Important Methods
+
+Prefix Sum / Difference Array
+
+Union-Find (Disjoint Set Union)
+
+Fast Exponentiation
+
+Matrix Multiplication (Strassen)
+
+Modular Arithmetic (GCD, LCM, Extended Euclid)
+
+-----------------------------------------------
+
+Juspay → HyScale, Strong DSA, System Design, Fintech projects
+
+ServiceNow → JavaScript, Glide API, ITIL, CSA Certification, Workflow Automation
+
+Salesforce → Apex, Visualforce, Lightning Web Components (LWC), Trailhead Certs
+
+MoneyForward → Go (Golang), AWS, Databases, Fintech/SaaS knowledge
+
+Google → DSA, System Design, Distributed Systems, AI/ML, Cloud
+
+Microsoft → DSA, C#/Java, Azure, System Design, OOP, DevOps
+
+Amazon (AWS) → DSA, Java/Python, Cloud (AWS), Distributed Systems, Scalability
+
+Meta (Facebook) → DSA, System Design, Backend (C++/Python), ML/AI, React
+
+Netflix → Java/Scala, Microservices, Cloud (AWS), Big Data (Spark/Kafka)
+
+Uber → Go/Java, Distributed Systems, Realtime Data, Scalability, DSA
+
+Stripe → Ruby/Go, Payments APIs, Security, System Design, Fintech domain
+
+Adobe → C++, Java, DSA, Computer Graphics, Cloud/SaaS tools
+
+Service-based (Infosys, TCS, Wipro, Accenture) → Java, Python, SQL, Basic DSA, Cloud fundamentals
